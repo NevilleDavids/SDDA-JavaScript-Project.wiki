@@ -18,8 +18,8 @@ _From here Client's manage their existing policies_
 ![](https://github.com/NevilleDavids/SDDA-JavaScript-Project/blob/pre/Documentation/Client%20Home%20Page.png)
 
 ### Admin Homepage
-_After logging in the user is automatically directed to the admin homepage if they are an admin_
-_Nobody can apply to be an admin; the admin user is registered beforehand in the back end_
+_After logging in the user is automatically directed to the admin homepage if they are an admin_<br>
+_Nobody can apply to be an admin; the admin user is registered beforehand in the back end_<br>
 _Admins can review/edit/delete existing policies and add new ones_
 ![](https://github.com/NevilleDavids/SDDA-JavaScript-Project/blob/pre/Documentation/Admin%20Home%20Page.png)
 
